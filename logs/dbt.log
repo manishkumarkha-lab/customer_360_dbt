@@ -1,0 +1,120 @@
+[0m17:47:51.926975 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EF33E05400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EF31568E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EF366F3ED0>]}
+
+
+============================== 17:47:51.965307 | 9fc5df6e-22eb-4199-8452-3fa7621b24ae ==============================
+[0m17:47:51.965307 [info ] [MainThread]: Running with dbt=1.12.0
+[0m17:47:51.968298 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\manishkumar.kha\\.dbt', 'invocation_command': 'dbt init customer_360_analytics', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m17:47:52.214514 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\manishkumar.kha\.dbt
+[0m17:47:52.225928 [debug] [MainThread]: Starter project path: C:\Users\manishkumar.kha\Documents\customer_360_DBT\dbt-env\Lib\site-packages\dbt\include\starter_project
+[0m17:47:52.379610 [info ] [MainThread]: Setting up your profile.
+[0m17:48:14.316283 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m17:48:14.316791 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m17:48:14.317100 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m17:52:48.501747 [info ] [MainThread]: Profile customer_360_analytics written to C:\Users\manishkumar.kha\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m17:52:48.510411 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m17:52:48.511452 [info ] [MainThread]: dbt version: 1.12.0
+[0m17:52:48.512038 [info ] [MainThread]: python version: 3.14.5
+[0m17:52:48.512460 [info ] [MainThread]: python path: C:\Users\manishkumar.kha\Documents\customer_360_DBT\dbt-env\Scripts\python.exe
+[0m17:52:48.513011 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m17:52:48.592113 [info ] [MainThread]: Using profiles dir at C:\Users\manishkumar.kha\.dbt
+[0m17:52:48.592896 [info ] [MainThread]: Using profiles.yml file at C:\Users\manishkumar.kha\.dbt\profiles.yml
+[0m17:52:48.593444 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\manishkumar.kha\Documents\customer_360_DBT\customer_360_analytics\dbt_project.yml
+[0m17:52:48.596600 [info ] [MainThread]: adapter type: snowflake
+[0m17:52:48.598290 [info ] [MainThread]: adapter version: 1.12.0
+[0m17:52:48.709067 [info ] [MainThread]: Configuration:
+[0m17:52:48.709822 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m17:52:48.710364 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m17:52:48.710903 [info ] [MainThread]: Required dependencies:
+[0m17:52:48.711270 [debug] [MainThread]: Executing "git --help"
+[0m17:52:48.716617 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m17:52:48.717386 [info ] [MainThread]: Connection:
+[0m17:52:48.717957 [info ] [MainThread]:   account: NACOEPY-DW27907
+[0m17:52:48.718524 [info ] [MainThread]:   user: Tiger2026
+[0m17:52:48.718988 [info ] [MainThread]:   database: customer360
+[0m17:52:48.719522 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m17:52:48.720030 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m17:52:48.720904 [info ] [MainThread]:   schema: source
+[0m17:52:48.721379 [info ] [MainThread]:   authenticator: None
+[0m17:52:48.721833 [info ] [MainThread]:   oauth_client_id: None
+[0m17:52:48.722299 [info ] [MainThread]:   query_tag: None
+[0m17:52:48.722690 [info ] [MainThread]:   client_session_keep_alive: False
+[0m17:52:48.723167 [info ] [MainThread]:   host: None
+[0m17:52:48.723615 [info ] [MainThread]:   port: None
+[0m17:52:48.724060 [info ] [MainThread]:   proxy_host: None
+[0m17:52:48.724476 [info ] [MainThread]:   proxy_port: None
+[0m17:52:48.724917 [info ] [MainThread]:   protocol: None
+[0m17:52:48.725371 [info ] [MainThread]:   connect_retries: 1
+[0m17:52:48.725814 [info ] [MainThread]:   connect_timeout: None
+[0m17:52:48.726230 [info ] [MainThread]:   retry_on_database_errors: False
+[0m17:52:48.726691 [info ] [MainThread]:   retry_all: False
+[0m17:52:48.727174 [info ] [MainThread]:   insecure_mode: False
+[0m17:52:48.727660 [info ] [MainThread]:   reuse_connections: True
+[0m17:52:48.728196 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m17:52:48.728642 [info ] [MainThread]:   workload_identity_provider: None
+[0m17:52:48.729107 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m17:52:48.729697 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m17:52:48.731022 [info ] [MainThread]: Registered adapter: snowflake=1.12.0
+[0m17:52:49.359438 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m17:52:49.364356 [debug] [MainThread]: Using snowflake connection "debug"
+[0m17:52:49.364741 [debug] [MainThread]: On debug: select 1 as id
+[0m17:52:49.365020 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:52:51.100046 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.735 seconds
+[0m17:52:51.100882 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m17:52:51.101544 [info ] [MainThread]: [31m1 check failed:[0m
+[0m17:52:51.102112 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m17:52:51.102853 [info ] [MainThread]: Your new dbt project "customer_360_analytics" was created!
+Initialized new project in C:\Users\manishkumar.kha\Documents\customer_360_DBT\customer_360_analytics\customer_360_analytics
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:52:51.103527 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m17:52:51.104795 [debug] [MainThread]: Command `dbt init` succeeded at 17:52:51.104688 after 299.83 seconds
+[0m17:52:51.105471 [debug] [MainThread]: Connection 'debug' was left open.
+[0m17:52:51.106089 [debug] [MainThread]: On debug: Close
+[0m17:52:51.268967 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EF396DC050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EF384EAC30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EF3849E690>]}
+[0m17:52:51.269530 [debug] [MainThread]: Flushing usage events
+[0m17:52:53.160618 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:17:10.377334 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE74CA5400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE72458E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE7752F9D0>]}
+
+
+============================== 17:17:10.465799 | f5a087e4-ffc2-45e3-ade9-be9be2d1d888 ==============================
+[0m17:17:10.465799 [info ] [MainThread]: Running with dbt=1.12.0
+[0m17:17:10.468369 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\manishkumar.kha\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'logs'}
+[0m17:17:10.469218 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\manishkumar.kha\Documents\customer_360_DBT\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:17:10.471227 [debug] [MainThread]: Command `dbt run` failed at 17:17:10.471062 after 0.63 seconds
+[0m17:17:10.471698 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE77584E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE775A7E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE77608D10>]}
+[0m17:17:10.472137 [debug] [MainThread]: Flushing usage events
+[0m17:17:12.699038 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:52:34.458983 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026D71145400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026D6E8F8E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026D739C39D0>]}
+
+
+============================== 12:52:34.559762 | 1b795a93-2cf5-40a8-ac1f-8e7a9b9ec719 ==============================
+[0m12:52:34.559762 [info ] [MainThread]: Running with dbt=1.12.0
+[0m12:52:34.561735 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\manishkumar.kha\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt test --select stg_orders', 'log_path': 'logs'}
+[0m12:52:34.562528 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\manishkumar.kha\Documents\customer_360_DBT\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m12:52:34.566116 [debug] [MainThread]: Command `dbt test` failed at 12:52:34.565687 after 1.57 seconds
+[0m12:52:34.566927 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026D73A20E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026D73A43E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026D73AACD10>]}
+[0m12:52:34.567758 [debug] [MainThread]: Flushing usage events
+[0m12:52:37.075443 [debug] [MainThread]: An error was encountered while trying to flush usage events
